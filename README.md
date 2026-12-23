@@ -11,6 +11,8 @@ Final outputs include:
 
 ---
 
+![Power BI dashboard for customer subscriptions, spending and sales by category](docs/customer.png)
+
 ## Dataset
 The dataset contains customer-level data such as:
 - Demographics (e.g., age, gender)
